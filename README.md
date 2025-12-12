@@ -1,15 +1,14 @@
-# BEAVS5 Firmware and Simulation
+# BEAVS 4.1
 
 ## Overview
 
-This is the repo for SCRT's beavs module. Which is designed to extend servo
-actuated blades to control rocket drag and hit a target height of 10,000 ft.
-This contains the arduino firmware (in Arduino/BEAVS5_Main) for the system as
-well as a C++ simulation to run the firmware in a variety of test conditions.
-This simulation has python bindings through pybind11 to allow for usage a python
-rocket simulation [here](https://github.com/SCRT-Capstone-2025-26/SCRT_Rocket_SIM).
+This repository contains the software for BEAVS 4.1
 
-This board is undergoing hardware redesign so this code is in flux.
+BEAVS 4 can be found [here](https://github.com/colinhalebrown/BEAVS4).
+
+BEAVS 5 can be found [here](https://github.com/SCRT-Capstone-2025-26/BEAVS5-2025-2026).
+
+BEAVS 4.1 branches from BEAVS 5, incorporating the work done by succeeding capstone students on the project following myself and Colin Hale-Brown.
 
 ## How Run
 
@@ -25,7 +24,3 @@ will export the built python to different parts of the file structure where it i
 expected.
 
 To run the tests simply run ``pytest`` in the root.
-
-## Team
-
-This was created for an OSU capstone and more info can be found at the main [repo](https://github.com/SCRT-Capstone-2025-26/SCRT_Rocket_SIM).
